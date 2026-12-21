@@ -15,7 +15,6 @@ button { display: block; width: 100%; padding: 17px; margin: 12px 0; border: 0; 
 </head>
 <body>
 <header>
-<h1>FUTBOL VİZYONU 2027</h1>
 <p>KENDİ FUTBOL DÜNYANI YÖNET</p>  
 <main>
 <div class="hero">
@@ -27,6 +26,12 @@ button { display: block; width: 100%; padding: 17px; margin: 12px 0; border: 0; 
 <button class="secondary">PROFİL VE AYARLAR</button>  
 </main>
 <script>
+const liste = document.getElementById('sehirListesi');
+sehirler.forEach(sehir => {
+let secenek = document.createElement('option');
+secenek.value = sehir;
+liste.appendChild(secenek);
+});  
 function kariyerTuru(){ 
 function anaSayfayaDon(){
 document.getElementById('create').style.display='none';
@@ -49,7 +54,8 @@ document.getElementById('career').style.display='block';
 <input id="isim" placeholder="Adın" style="padding:12px;width:90%;margin:6px;">
 <input id="soyisim" placeholder="Soyadın" style="padding:12px;width:90%;margin:6px;">
 <input id="yas" type="number" placeholder="Yaşın" min="18" max="80" style="padding:12px;width:90%;margin:6px;">
-<input id="memleket" placeholder="Memleketin" style="padding:12px;width:90%;margin:6px;">
+<input id="memleket" list="sehirListesi" placeholder="Şehir seç veya ara..." style="padding:12px;width:90%;margin:6px;">
+<datalist id="sehirListesi"></datalist>
 <input id="kulup" placeholder="Favori kulübün" style="padding:12px;width:90%;margin:6px;">
 <button onclick="kariyerTuru()">DEVAM ET</button>
 </section>
