@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Futbol Vizyonu 2027</title>
+<h1 onclick="anaSayfayaDon()" style="cursor:pointer;">⚽ FUTBOL VİZYONU 2027</h1>
 <style>
 body { margin: 0; background: #edf3f7; font-family: Arial, sans-serif; text-align: center; color: #19354b; }
 header { background: #173b55; color: white; padding: 25px; } 
@@ -27,7 +27,12 @@ button { display: block; width: 100%; padding: 17px; margin: 12px 0; border: 0; 
 <button class="secondary">PROFİL VE AYARLAR</button>  
 </main>
 <script>
-function kariyerTuru(){
+function kariyerTuru(){ 
+function anaSayfayaDon(){
+document.getElementById('create').style.display='none';
+document.getElementById('career').style.display='none';
+document.querySelector('main').style.display='block';
+}
 let ad=document.getElementById('isim').value;
 let soyad=document.getElementById('soyisim').value;
 let yas=document.getElementById('yas').value;
